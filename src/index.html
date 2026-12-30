@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f0308a">
+<meta name="description" content="Kejar Order: game mengantar pesanan makanan naik motor. Hindari angkot dan lubang, sampai sebelum waktunya habis.">
+<title>Kejar Order</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f0308a'/%3E%3Cpath d='M14 38a18 18 0 0 1 36 0v6H14z' fill='%23fff'/%3E%3Cpath d='M30 28h22v10H30z' fill='%23231a2c'/%3E%3C/svg%3E">
+<style>/*GAYA*/</style>
+</head>
+<body data-mode="muat">
+<canvas id="kanvas" aria-label="Area permainan"></canvas>
+
+<div id="hud" hidden>
+  <div class="baris">
+    <output id="uang">Rp 0</output>
+    <div id="bintang" role="img"><i></i><i></i><i></i><i></i><i></i></div>
+    <button class="bulat" data-aksi="jeda" aria-label="Jeda"><svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+  </div>
+  <div id="pesanan">
+    <div class="p-teks"><strong id="p-apa"></strong><span id="p-waktu"></span></div>
+    <span id="p-jarak"></span>
+    <div class="rel"><b id="p-isi"></b></div>
+  </div>
+  <div id="petunjuk"><svg viewBox="0 0 120 40" aria-hidden="true"><path d="M22 20H4m0 0 9-9M4 20l9 9M98 20h18m0 0-9-9m9 9-9 9" /><circle cx="60" cy="20" r="11"/></svg><p>Geser untuk pindah lajur</p></div>
+</div>
+<div id="kabar" role="status"></div>
+
+<section id="muat" class="layar"><p>Memanaskan mesin</p><div class="rel"><b id="m-isi"></b></div></section>
+
+<section id="menu" class="layar" hidden>
+  <div class="papan"><h1><span>Kejar</span><span>Order</span></h1></div>
+  <div class="bawah">
+    <p class="ajak">Ambil makanan di warung, antar sebelum waktunya habis. Awas emak-emak sein kiri belok kanan, hajatan, anjing galak, ayam, dan hujan mendadak.</p>
+    <div class="tombol"><button class="utama" data-aksi="mulai">Mulai narik</button><button class="bulat besar" data-aksi="suara"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="bunyi" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="bisu" d="m16 9 5 6m0-6-5 6"/></svg></button></div>
+    <p id="rekor"></p>
+    <details><summary>Tentang game ini</summary><div>
+      <p>Model 3D: "Asia 3D Assets" karya PandhuWibowo, lisensi CC BY 4.0, diubah (warna, pose, dan diringankan). github.com/PandhuWibowo/asia-3d-assets</p>
+      <p>Tubuh pengendara berasal dari Microsoft Rocketbox (MIT). Tekstur bangunan dari Poly Haven (CC0). Mesin 3D: three.js (MIT). Huruf: Bowlby One dan Baloo 2 (OFL).</p>
+      <p>Data gerak dari mocap.cs.cmu.edu, dibuat dengan dana NSF EIA-0196217.</p>
+      <p>&copy; 2026 | Developed by Adrian | Made with passion 🔥</p></div></details>
+  </div>
+</section>
+
+<section id="jeda" class="layar" hidden><div class="kartu"><h2>Istirahat dulu</h2><button class="utama" data-aksi="lanjut">Lanjut</button><div class="tombol"><button class="kedua" data-aksi="menu">Ke menu</button><button class="bulat besar" data-aksi="suara"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="bunyi" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="bisu" d="m16 9 5 6m0-6-5 6"/></svg></button></div></div></section>
+
+<section id="akhir" class="layar" hidden><div class="kartu"><h2>Rating habis</h2><p id="a-sebab"></p><p class="hasil" id="a-uang"></p><p id="a-rekor"></p>
+  <dl><div><dt>Pesanan</dt><dd id="a-pesan"></dd></div><div><dt>Kekacauan lolos</dt><dd id="a-kacau"></dd></div><div><dt>Jarak</dt><dd id="a-jarak"></dd></div></dl>
+  <button class="utama" id="main-lagi" data-aksi="mulai">Narik lagi</button><button class="kedua" data-aksi="menu">Ke menu</button></div></section>
+<!--ASET-->
+<script type="module">/*KODE*/</script>
+</body>
+</html>

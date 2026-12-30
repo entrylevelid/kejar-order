@@ -1,0 +1,8 @@
+node_modules/
+dist/
+__pycache__/
+aset-asli/*
+!aset-asli/CREDITS.md
+!aset-asli/LICENSE*
+aset/mentah/
+sementara/
