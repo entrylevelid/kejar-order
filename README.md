@@ -1,6 +1,8 @@
 # Kejar Order
 Game ojol pink antar pesanan. Three.js (gambar), Blender (model).
 
+**Main langsung: https://entrylevelid.github.io/kejar-order/**
+
 - Membangun: `npm install`, lalu `npm run build`. Uji aturan main: `npm test`.
 - Main: buka `dist/kejar-order.html`, atau layani `dist/situs/` dengan server web apa saja.
 - Satu berkas untuk HP: `dist/kejar-order.html` (6 MB, tidak butuh internet).
@@ -24,5 +26,7 @@ Uji cepat dengan kartu grafis: `UJI=laptop GPU=1 node uji2.cjs`.
 Model asli (`aset-asli/*.glb`) dan hasil mentah Blender (`aset/mentah/`) terlalu besar. Model asli diambil dari https://github.com/PandhuWibowo/asia-3d-assets, dan hanya perlu kalau modelnya mau diubah; aset jadi sudah ada di `aset/jadi`.
 
 ## Lisensi
-Model: "Asia 3D Assets" oleh PandhuWibowo, CC BY 4.0, diubah. Wajib dicantumkan (ada di menu "Tentang game ini"). Rinciannya di `aset-asli/CREDITS.md`.
+Kode: MIT (`LICENSE`), bebas dipakai ulang. Lisensi itu tidak berlaku untuk model, tekstur, dan huruf di bawah ini.
+
+Model (`aset/`): "Asia 3D Assets" oleh PandhuWibowo, CC BY 4.0, diubah. Wajib dicantumkan (ada di menu "Tentang game ini"). Rinciannya di `aset-asli/CREDITS.md`.
 Huruf: Baloo 2 dan Bowlby One dari Google Fonts (SIL OFL 1.1, `huruf/OFL-*.txt`). Three.js: MIT (`vendor/LICENSE`).
